@@ -1,0 +1,3 @@
+- mysqlclient: docker run -it --rm --name mysqlterm --link mysql mysql:8.2 sh -c 'exec mysql -h"mysql" -P"3306" -umysqluser -p"mysqlpw"'
+
+- watcher: docker run -it --rm --name watcher --link kafka:kafka quay.io/debezium/kafka:3.4 /kafka/bin/kafka-console-consumer.sh --bootstrap-server kafka:29092 --topic dbserver1.inventory.customers --from-beginning
